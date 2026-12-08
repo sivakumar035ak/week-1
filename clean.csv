@@ -1,0 +1,23 @@
+date,category,description,amount
+2026-12-01,Food,Grocery shopping,125.5
+2026-12-01,Transport,Metro pass,45.0
+2026-12-02,Home,Rent payment,850.0
+2026-12-02,Food,Restaurant lunch,38.75
+2026-12-03,Entertainment,Cinema tickets,32.0
+2026-12-03,Shopping,Winter jacket,180.0
+2026-12-04,Transport,Fuel,60.25
+2026-12-04,Health,Pharmacy,24.9
+2026-12-05,Food,Groceries,110.2
+2026-12-05,Utilities,Electricity bill,95.4
+2026-12-06,Education,Textbook,75.0
+2026-12-06,Entertainment,Music subscription,12.99
+2026-12-07,Shopping,Shoes,89.99
+2026-12-07,Health,Dental checkup,150.0
+2026-12-08,Transport,Bus ticket,8.5
+2026-12-08,Utilities,Internet bill,65.0
+2026-12-08,Food,Dinner,55.8
+2026-12-08,Education,Course fee,200.0
+2026-12-04,Unknown,Missing category,42.5
+2026-12-05,Utilities,Missing amount,60.25
+2026-12-06,Health,No description,29.75
+Unknown,Food,Missing date,30.0
